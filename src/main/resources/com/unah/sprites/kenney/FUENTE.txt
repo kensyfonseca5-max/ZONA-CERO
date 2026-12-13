@@ -1,0 +1,21 @@
+Kenney - Top-down Shooter
+https://kenney.nl/assets/top-down-shooter
+Licencia CC0. PNG originales; orientacion y escala al dibujar.
+zombi <- PNG/Zombie 1/zoimbie1_stand.png
+zombi_ataque <- PNG/Zombie 1/zoimbie1_hold.png
+suelo <- PNG/Tiles/tile_93.png
+linea <- PNG/Tiles/tile_89.png
+muro <- PNG/Tiles/tile_271.png
+caja <- PNG/Tiles/tile_129.png
+contenedor <- PNG/Tiles/tile_343.png
+barril <- PNG/Tiles/tile_316.png
+bala <- PNG/Tiles/tile_241.png
+suministro <- PNG/Tiles/tile_129.png
+escombros <- PNG/Tiles/tile_292.png
+grieta <- PNG/Tiles/tile_293.png
+superviviente <- PNG/Survivor 1/survivor1_gun.png
+superviviente_descanso <- PNG/Survivor 1/survivor1_hold.png
+
+barrera-peligro <- PNG/Tiles/tile_243.png
+derrame-peligro <- PNG/Tiles/tile_319.png
+socavon-peligro <- PNG/Tiles/tile_196.png
