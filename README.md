@@ -19,6 +19,8 @@ mvn clean javafx:run
 - **↓ + Espacio** fuerza un disparo hacia atrás.
 - **C** abre la clasificación desde el menú o la pantalla de resultado.
 - **Esc** vuelve al menú.
+ENLACE DE VIDEO EN YOUTUBE: https://youtu.be/ijN9V8jb0hc
+
 
 ## Código
 
